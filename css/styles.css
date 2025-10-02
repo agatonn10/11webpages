@@ -1,0 +1,94 @@
+/* Reseteamos los márgenes y paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo global */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1b1b1b;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Estilos para el encabezado principal */
+.Site-primary {
+    background: linear-gradient(135deg, #200042, #000000);
+    color: #ffffff;
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.Site-primary h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.caption {
+    font-size: 1.2rem;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+/* Estilos del main y la lista de enlaces */
+.Site-link {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-pages {
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1rem;
+    padding: 0;
+}
+
+.list-pages li {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Estilos de los enlaces */
+.list-pages a {
+    display: block;
+    background-color: #000000;
+    color: #6900f3;
+    text-decoration: none;
+    text-align: center;
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover en los enlaces */
+.list-pages a:hover {
+    background-color: #2575fc;
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Efecto hover en los items de la lista */
+.list-pages li:hover {
+    transform: scale(1.05);
+}
+
+/* Estilos para el footer (si agregas uno más tarde) */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #333;
+    color: #fff;
+}
