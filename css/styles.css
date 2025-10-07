@@ -1,29 +1,25 @@
-/* Reseteamos los márgenes y paddings */
+/* ===== Reset general ===== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Estilo global */
 body {
-    font-family: 'Arial', sans-serif;
-    background-color: #1b1b1b;
-    color: #333;
-    line-height: 1.6;
+    font-family: sans-serif;
+    background-color: #181818;
+    color: #fff;
 }
 
-/* Estilos para el encabezado principal */
 .Site-primary {
-    background: linear-gradient(135deg, #200042, #000000);
-    color: #ffffff;
+    background-color: #000;
+    color: #fff;
     padding: 2rem 0;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
 .Site-primary h1 {
-    font-size: 3rem;
+    font-size: 2.8rem;
     margin-bottom: 1rem;
 }
 
@@ -33,9 +29,8 @@ body {
     letter-spacing: 2px;
 }
 
-/* Estilos del main y la lista de enlaces */
 .Site-link {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 2rem auto;
     padding: 1rem;
 }
@@ -49,46 +44,48 @@ nav {
 .list-pages {
     list-style-type: none;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-    gap: 1rem;
-    padding: 0;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.2rem;
 }
 
-.list-pages li {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-/* Estilos de los enlaces */
 .list-pages a {
-    display: block;
-    background-color: #000000;
-    color: #6900f3;
-    text-decoration: none;
-    text-align: center;
-    padding: 1.5rem 2rem;
-    border-radius: 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 140px;
+    color: white;
+    font-weight: bold;
     font-size: 1.2rem;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease;
+    border-radius: 20px;
+    text-decoration: none;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-/* Efecto hover en los enlaces */
-.list-pages a:hover {
-    background-color: #2575fc;
-    color: #fff;
-    transform: translateY(-5px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+.list-pages a::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+    border-radius: 15px;
+}  
+
+.list-pages a:hover::before {
+    background-color: rgba(0, 0, 0, 0.2);
 }
 
-/* Efecto hover en los items de la lista */
-.list-pages li:hover {
-    transform: scale(1.05);
-}
-
-/* Estilos para el footer (si agregas uno más tarde) */
-footer {
-    text-align: center;
-    padding: 2rem;
-    background-color: #333;
-    color: #fff;
-}
+.banner1 { background-image: url("../assets/banner/banner1.png"); }
+.banner2 { background-image: url("../assets/banner/banner2.png"); }
+.banner3 { background-image: url("../assets/banner/banner3.png"); }
+.banner4 { background-image: url("../assets/banner/banner4.png"); }
+.banner5 { background-image: url("../assets/banner/banner5.png"); }
+.banner6 { background-image: url("../assets/banner/banner6.png"); }
+.banner7 { background-image: url("../assets/banner/banner7.png"); }
+.banner8 { background-image: url("../assets/banner/banner8.png"); }
+.banner9 { background-image: url("../assets/banner/banner9.png"); }
+.banner10 { background-image: url("../assets/banner/banner10.png"); }
+.banner11 { background-image: url("../assets/banner/banner11.png");}
